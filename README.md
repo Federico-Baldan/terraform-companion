@@ -43,7 +43,7 @@ You almost certainly already run the [HashiCorp Terraform](https://marketplace.v
 code --install-extension Federico-Baldan.tf-companion
 ```
 
-Needs VS Code 1.138 or newer. Activates when the workspace has a `.tf` file or a Terraform file is open.
+Needs VS Code 1.145 or newer. Activates when the workspace has a `.tf` file or a Terraform file is open.
 
 ## Version CodeLens
 
