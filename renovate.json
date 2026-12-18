@@ -113,8 +113,8 @@
       "addLabels": ["needs-review"]
     },
     {
-      "description": "The extension host loads dist/*.wasm copied from these packages by esbuild.mjs, so a bundler bump is a packaging change. CI packages a VSIX, which is the check that matters. `minor` is listed because esbuild is still 0.x: semver calls 0.25→0.28 a minor, so a major-only rule would never fire for it and every breaking bundler release would automerge as a devDependency.",
-      "matchPackageNames": ["esbuild", "@vscode/vsce"],
+      "description": "The extension host loads dist/*.wasm copied from these packages by esbuild.mjs, so a bundler bump is a packaging change. CI packages a VSIX, which is the check that matters. `minor` is listed because esbuild is still 0.x: semver calls 0.25→0.28 a minor, so a major-only rule would never fire for it and every breaking bundler release would automerge as a devDependency. ovsx is here because only a real release runs it, so CI cannot catch a bad bump.",
+      "matchPackageNames": ["esbuild", "@vscode/vsce", "ovsx"],
       "matchUpdateTypes": ["major", "minor"],
       "automerge": false,
       "addLabels": ["needs-review"]
