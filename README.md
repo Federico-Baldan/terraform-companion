@@ -10,13 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=Federico-Baldan.tf-companion"><img src="https://vsmarketplacebadges.dev/version-short/Federico-Baldan.tf-companion.svg?label=marketplace&amp;color=7B42BC" alt="VS Code Marketplace version"></a>
   <a href="https://github.com/Federico-Baldan/terraform-companion/actions/workflows/ci.yml"><img src="https://github.com/Federico-Baldan/terraform-companion/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT licence"></a>
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=Federico-Baldan.tf-companion"><strong>Install from the VS Code Marketplace →</strong></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=Federico-Baldan.tf-companion"><img src="https://vsmarketplacebadges.dev/version-short/Federico-Baldan.tf-companion.svg?style=for-the-badge&amp;label=VS%20Code&amp;color=7B42BC" alt="Install from the VS Code Marketplace"></a>
+  <a href="https://open-vsx.org/extension/Federico-Baldan/tf-companion"><img src="https://img.shields.io/open-vsx/v/Federico-Baldan/tf-companion?style=for-the-badge&amp;label=Open%20VSX&amp;color=7B42BC" alt="Install from Open VSX"></a>
+  <br>
+  <sub>Same version on both. <b>VS Code</b> uses the Marketplace; <b>VSCodium, Cursor, Gitpod and Eclipse Theia</b> use Open VSX.</sub>
 </p>
 
 <p align="center">
@@ -39,11 +41,21 @@ You almost certainly already run the [HashiCorp Terraform](https://marketplace.v
 
 ## Install
 
+Search for **Terraform Companion** in the extensions view, or from a terminal:
+
+**VS Code**, from the [Marketplace](https://marketplace.visualstudio.com/items?itemName=Federico-Baldan.tf-companion):
+
 ```bash
 code --install-extension Federico-Baldan.tf-companion
 ```
 
-Needs VS Code 1.145 or newer. Activates when the workspace has a `.tf` file or a Terraform file is open.
+**VSCodium, Cursor, Gitpod, Eclipse Theia**, from [Open VSX](https://open-vsx.org/extension/Federico-Baldan/tf-companion):
+
+```bash
+codium --install-extension Federico-Baldan.tf-companion
+```
+
+Needs VS Code 1.145 or newer, or an editor built on it. Activates when the workspace has a `.tf` file or a Terraform file is open.
 
 ## Version CodeLens
 
