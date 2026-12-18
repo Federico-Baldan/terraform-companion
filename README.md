@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=Federico-Baldan.tf-companion"><img src="https://vsmarketplacebadges.dev/version-short/Federico-Baldan.tf-companion.svg?style=for-the-badge&amp;label=VS%20Code%20Marketplace&amp;color=7B42BC" alt="Install from the VS Code Marketplace"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=Federico-Baldan.tf-companion"><img src="https://vsmarketplacebadges.dev/version-short/Federico-Baldan.tf-companion.svg?style=for-the-badge&amp;label=VS%20Code&amp;color=7B42BC" alt="Install from the VS Code Marketplace"></a>
   <a href="https://open-vsx.org/extension/Federico-Baldan/tf-companion"><img src="https://img.shields.io/open-vsx/v/Federico-Baldan/tf-companion?style=for-the-badge&amp;label=Open%20VSX&amp;color=7B42BC" alt="Install from Open VSX"></a>
   <br>
   <sub>Same version on both. <b>VS Code</b> uses the Marketplace; <b>VSCodium, Cursor, Gitpod and Eclipse Theia</b> use Open VSX.</sub>
