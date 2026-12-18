@@ -2,6 +2,13 @@
 
 Notable changes to Terraform Companion. Versions follow semver; dates are ISO (YYYY-MM-DD).
 
+## [1.3.4](https://github.com/Federico-Baldan/terraform-companion/compare/v1.3.3...v1.3.4) (2026-12-18)
+
+
+### Bug Fixes
+
+* list Open VSX next to the Marketplace in the README ([#132](https://github.com/Federico-Baldan/terraform-companion/issues/132)) ([65f34fe](https://github.com/Federico-Baldan/terraform-companion/commit/65f34fe1a41d2ce4dfdca214893c0131e1a06a97))
+
 ## [1.3.3](https://github.com/Federico-Baldan/terraform-companion/compare/v1.3.2...v1.3.3) (2026-12-13)
 
 
