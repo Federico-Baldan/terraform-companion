@@ -6,6 +6,7 @@
     ":separateMultipleMajorReleases"
   ],
   "timezone": "Europe/Rome",
+  "gitAuthor": "Federico Baldan <117746830+Federico-Baldan@users.noreply.github.com>",
   "labels": ["dependencies"],
   "rangeStrategy": "bump",
   "dependencyDashboard": {
