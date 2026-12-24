@@ -2,6 +2,13 @@
 
 Notable changes to Terraform Companion. Versions follow semver; dates are ISO (YYYY-MM-DD).
 
+## [1.3.5](https://github.com/Federico-Baldan/terraform-companion/compare/v1.3.4...v1.3.5) (2026-12-24)
+
+
+### Bug Fixes
+
+* update gitAuthor in renovate.json for consistency ([8413ca1](https://github.com/Federico-Baldan/terraform-companion/commit/8413ca1bb2b7264896d5c8094238e18386dfea82))
+
 ## [1.3.4](https://github.com/Federico-Baldan/terraform-companion/compare/v1.3.3...v1.3.4) (2026-12-18)
 
 
