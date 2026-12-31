@@ -2,6 +2,13 @@
 
 Notable changes to Terraform Companion. Versions follow semver; dates are ISO (YYYY-MM-DD).
 
+## [1.3.6](https://github.com/Federico-Baldan/terraform-companion/compare/v1.3.5...v1.3.6) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update dependency web-tree-sitter to v0.27.3 ([#130](https://github.com/Federico-Baldan/terraform-companion/issues/130)) ([c97607f](https://github.com/Federico-Baldan/terraform-companion/commit/c97607f2efcfd2a0001773f2e829dbea13bf9921))
+
 ## [1.3.5](https://github.com/Federico-Baldan/terraform-companion/compare/v1.3.4...v1.3.5) (2026-12-28)
 
 
